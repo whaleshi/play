@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.data
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+
+# Private local development routes; never publish these pages.
+/app/character-studio/
+/app/game/

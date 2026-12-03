@@ -1,0 +1,115 @@
+export type HeroClass = "archer" | "mage" | "gunner" | "swordsman" | "engineer";
+export const HEROES = {
+	engineer: {
+		name: "零界",
+		title: "跃迁工程师",
+		tag: "科技 · 控场",
+		color: "#75dce7",
+		description:
+			"封闭战术头盔与青蓝目镜，灰白轻甲、深色关节和背部能量模组。右腕集成脉冲炮，另一手操作全息终端；以 EMP、激光栅栏、固定力场和牵引装置控制战场。",
+		weapon: "腕载脉冲炮 / 战术终端 / 能量背包",
+		silhouette: "青蓝面罩、灰白护甲、能量模组与发光腕甲",
+		palette: ["#d9ebed", "#85a8b0", "#3d626e", "#193b49", "#72e8ef"],
+		fx: [
+			"scifi/emp-blast",
+			"scifi/force-field",
+			"scifi/laser-grid",
+			"scifi/tractor-beam",
+			"scifi/energy-core",
+			"scifi/warp-in",
+			"scifi/warp-out",
+			"projectiles/laser-bolt",
+		],
+		future: "K EMP · L 激光栅栏 · U 力场 · I 牵引 · O 跃迁",
+	},
+	archer: {
+		name: "林隼",
+		title: "长弓游侠",
+		tag: "轻盈 · 精准",
+		color: "#a8c990",
+		description:
+			"森绿兜帽、短披风与皮革护具。以修长弓身和背后箭袋形成轮廓，拉弦时重心后移，射出后迅速回架。",
+		weapon: "反曲长弓 / 背负箭袋",
+		silhouette: "收腰短披风、长弓、尖叶兜帽",
+		palette: ["#b7e098", "#6fa665", "#416c4d", "#ba8242", "#e8d5a8"],
+		fx: ["projectiles/arrow", "moves/arrow-shot"],
+		future: "蓄力贯穿箭 · 连发箭",
+	},
+	mage: {
+		name: "星烬",
+		title: "奥术法师",
+		tag: "沉稳 · 神秘",
+		color: "#b5a0e0",
+		description:
+			"蓝紫尖帽与短外袍，双手徒手施展奥术。掌心凝聚紫色魔力，推出飞弹、持续引导光束、召下落星，也能消散为星屑向前闪现。",
+		weapon: "徒手施法",
+		silhouette: "尖帽、垂坠外袍、双手施法姿势",
+		palette: ["#c1a2ff", "#8b6ccf", "#544596", "#7edee6", "#e5efff"],
+		fx: [
+			"projectiles/magic-missile",
+			"arcane/arcane-beam",
+			"arcane/arcane-missiles",
+			"arcane/blink-out",
+			"arcane/blink-in",
+			"arcane/mana-burst",
+			"arcane/star-fall",
+		],
+		future: "K 奥术光束 · L 飞弹群 · U 闪现 · I 法力爆发 · O 落星",
+	},
+	gunner: {
+		name: "赤砂",
+		title: "荒野枪手",
+		tag: "利落 · 机敏",
+		color: "#d98d74",
+		description:
+			"宽檐帽、赤色围巾、短外套与枪套。紧凑的枪身和清晰的后坐力强调利落，另一只手保持平衡，不沿用拉弓或施法姿势。",
+		weapon: "短管手枪 / 腰侧枪套",
+		silhouette: "宽檐帽、红围巾、短外套",
+		palette: ["#d9b391", "#a67c5b", "#73533f", "#d66457", "#c6c4bc"],
+		fx: [
+			"projectiles/muzzle-pistol",
+			"projectiles/bullet-tracer",
+			"moves/pistol-shots",
+		],
+		future: "快速点射 · 扇形散弹",
+	},
+	swordsman: {
+		name: "岳锋",
+		title: "武器大师",
+		tag: "沉稳 · 破阵",
+		color: "#9fbfc9",
+		description:
+			"银发短束、深蓝战衣与单肩钢甲，主武器为银钢长剑。站定时剑锋斜上戒备，移动时收低剑身，挥斩由肩腰带动，另一手保持平衡。",
+		weapon: "银钢长剑 / 青铜护手",
+		silhouette: "银发、单侧肩甲、深蓝短战衣与长剑",
+		palette: ["#d9e2df", "#708b9d", "#344e65", "#bd9461", "#c9e5eb"],
+		fx: [
+			"melee/sword-slash",
+			"melee/double-slash",
+			"melee/heavy-cleave",
+			"melee/thrust",
+			"melee/spin-slash",
+			"impacts/parry",
+			"status/rage",
+			"moves/dash-strike",
+			"moves/sword-combo",
+		],
+		future: "R 狂怒 · H 剑御格挡 · K 冲刺斩 · L 十字双斩 · U 重劈 · I 突刺 · O 回旋斩",
+	},
+} as const;
+export const HERO_ORDER: HeroClass[] = [
+	"archer",
+	"mage",
+	"gunner",
+	"swordsman",
+	"engineer",
+];
+export type Action = "idle" | "walk" | "run" | "attack" | "jump" | "land";
+export const ACTIONS: Record<Action, string> = {
+	idle: "待机",
+	walk: "行走",
+	run: "跑步",
+	attack: "攻击",
+	jump: "跳跃",
+	land: "落地",
+};

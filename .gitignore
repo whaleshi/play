@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+.env*
+!.env.example
+!**/.env.example
+.vercel/
+
+.data/
+
+# Private local development routes; never publish these pages.
+/app/character-studio/
+/app/game/

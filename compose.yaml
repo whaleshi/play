@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:16-bookworm
+    environment:
+      POSTGRES_USER: pixel
+      POSTGRES_DB: pixel_odyssey
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in local .env}
+    volumes:
+      - player-data:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U pixel -d pixel_odyssey]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+    restart: unless-stopped
+  app:
+    build: .
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: postgresql://pixel:${POSTGRES_PASSWORD}@db:5432/pixel_odyssey
+      PORT: 3018
+      HOSTNAME_BIND: 0.0.0.0
+      COOKIE_SECURE: ${COOKIE_SECURE:-true}
+      ALLOWED_ORIGIN: ${ALLOWED_ORIGIN:-}
+    ports:
+      - 127.0.0.1:3018:3018
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  player-data:

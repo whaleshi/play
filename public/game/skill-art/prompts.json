@@ -1,0 +1,238 @@
+{
+  "tool": "built-in image_gen",
+  "style": "64x64-style pixel RPG skill illustrations",
+  "assets": [
+    {
+      "id": "shot",
+      "file": "shot.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a large recurved wooden longbow being drawn, taut pale bowstring, a bright green arrow on the string, forest green and warm gold. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 225336
+    },
+    {
+      "id": "normal",
+      "file": "normal.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: one broad steel arrowhead pointing diagonally upward, long wooden shaft and white feather fletching, engraved cold silver metal, cream highlights. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 215894
+    },
+    {
+      "id": "fire",
+      "file": "fire.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a broad arrowhead engulfed in a twisting orange-red pixel flame, white-yellow hot core, dark red embers, short diagonal wooden arrow shaft. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 231778
+    },
+    {
+      "id": "ice",
+      "file": "ice.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a frost-blue arrowhead with large angular ice crystals, frozen steel point, tiny six-point snowflake crystals, cyan and icy white. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 230850
+    },
+    {
+      "id": "explosive",
+      "file": "explosive.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: an arrowhead fitted with a red explosive canister, orange explosion bursting behind it, jagged yellow pixel blast and black-red smoke. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 231098
+    },
+    {
+      "id": "pistol",
+      "file": "pistol.webp",
+      "prompt": "TRUE 64x64 pixel art. Compact wild-west steel pistol firing one golden bullet, blue steel, brass, leather grip, dark teal background, large readable subject, no text or border.",
+      "width": 512,
+      "height": 512,
+      "bytes": 204240
+    },
+    {
+      "id": "launcher",
+      "file": "launcher.webp",
+      "prompt": "A square collectible card illustration for a retro pixel-art space adventure game. Subject: ONE small stylized red-and-white SPACE ROCKET flying diagonally up-right, silver pointed nose, chunky white fuselage, red triangular fins, brass band, brilliant orange and yellow square-pixel exhaust flame. Close-up, bold silhouette filling 80% of the tile. TRUE pixel art designed on a 64x64 grid with crisp square clusters, stepped outlines, solid-color 16-color shading and 1-pixel highlights, nearest-neighbor enlargement. Background midnight teal with a stepped-pixel vignette and a few glowing orange pixel sparks. High quality 16-bit RPG inventory artwork. No people, no text, no labels, no blueprint, no border, no UI, no smooth gradients, no brush strokes, no 3D render. Only the square pixel illustration.",
+      "width": 512,
+      "height": 512,
+      "bytes": 196406
+    },
+    {
+      "id": "gatling",
+      "file": "gatling.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a heavy six-barrel rotary gatling cannon with a clearly round cluster of dark steel barrels, brass ammo belt curling below, orange firing sparks. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 246966
+    },
+    {
+      "id": "homing",
+      "file": "homing.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a SMALL ground-mounted mortar tube on two sturdy tripod legs, three small red-tipped homing missiles arcing upward with orange exhaust trails. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 215078
+    },
+    {
+      "id": "slash",
+      "file": "slash.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: one broad silver longsword making a powerful diagonal blue slash, golden crossguard, large sharp sword blade, curved cyan pixel sword trail. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 220386
+    },
+    {
+      "id": "dash",
+      "file": "dash.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: one silver longsword thrusting forward with three bold blue speed afterimages behind it, forceful forward motion, navy and electric cyan. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 209212
+    },
+    {
+      "id": "cross",
+      "file": "cross.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: two large silver swords crossing in an X, warm gold guards, bright blue-white spark precisely where the blades cross, dark steel-blue. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 213032
+    },
+    {
+      "id": "cleave",
+      "file": "cleave.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a massive broad steel sword crashing vertically downward into cracked stone, sharp pale blade, golden guard and large orange angular ground fragments. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 209734
+    },
+    {
+      "id": "thrust",
+      "file": "thrust.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: an extremely sharp steel sword tip lunging diagonally forward, long narrow white-blue thrust streak, golden hilt at the lower corner. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 231952
+    },
+    {
+      "id": "spin",
+      "file": "spin.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: one silver sword cutting a circular cyan whirlwind, broad curved crescent blade trail surrounding the sword, white and sapphire pixel clusters. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 237484
+    },
+    {
+      "id": "guard",
+      "file": "guard.webp",
+      "prompt": "Edit this pixel-art skill icon. Remove the entire man's head, hair, face, torso and cape. Keep ONLY the large vertical silver longsword with gold crossguard, ONE gloved hand gripping its hilt, and the incoming orange energy projectile shattering into blue-white parry sparks against its blade. Recompose as a close-up of the weapon and effect that fills the square. Background should be the same midnight teal stepped-pixel vignette throughout where the man was. Preserve true hard-edged pixel art, the existing steel and gold palette, orange and cyan sparks, strong readable silhouette. No new face, no person, no text, no border, no blur, no smooth painting. The skill is a defensive sword block, not a character portrait.",
+      "width": 512,
+      "height": 512,
+      "bytes": 215416
+    },
+    {
+      "id": "rage",
+      "file": "rage.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a clenched armored fist surrounded by angular crimson rage flames, red wrist armor, intense white-red highlights, powerful silhouette. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 259536
+    },
+    {
+      "id": "missile",
+      "file": "missile.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: one bright violet arcane orb with a diamond white core and curling comet tail, sharp purple star fragments, dark indigo. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 218866
+    },
+    {
+      "id": "beam",
+      "file": "beam.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a huge horizontal purple-white arcane energy beam fired from a glowing open palm at the left, vivid violet energy bands and white hot central line. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 224786
+    },
+    {
+      "id": "volley",
+      "file": "volley.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: five distinct bright violet magic missiles fanning outward then converging toward the upper right, five white diamond heads, long curved purple tails. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 229298
+    },
+    {
+      "id": "blink",
+      "file": "blink.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a hooded mage silhouette splitting into violet pixel fragments between two glowing purple teleport rifts, clear solid silhouette at one end. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 233846
+    },
+    {
+      "id": "nova",
+      "file": "nova.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a large purple-white magical crystal exploding outward in a radial burst, eight bold angular rays, floating violet rune fragments. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 256856
+    },
+    {
+      "id": "stars",
+      "file": "stars.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: three white-violet falling stars raining diagonally down onto a small glowing arcane ground circle, long pointed purple meteor trails. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 236602
+    },
+    {
+      "id": "pulse",
+      "file": "pulse.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a large steel-blue armored forearm wrist cannon firing one cyan-white energy bolt, illuminated teal power coils, sharply defined armor plates. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 224584
+    },
+    {
+      "id": "emp",
+      "file": "emp.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a bright cyan lightning bolt inside a large expanding blue electrical pulse ring, pixel sparks radiating outward, strong blue-white electrical energy. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 232676
+    },
+    {
+      "id": "grid",
+      "file": "grid.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: two dark metal emitter posts with three red laser beams crossing between them, bright red-white intersections, heavy grounded sci-fi metal. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 221632
+    },
+    {
+      "id": "field",
+      "file": "field.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a luminous cyan hexagonal energy shield dome protecting a tiny central power core, large clearly readable hexagonal plates, dark navy and turquoise. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 209272
+    },
+    {
+      "id": "tractor",
+      "file": "tractor.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a small hovering metal saucer projector casting a bright cyan triangular tractor beam onto a floating stone block, vertical upward energy arrows. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 203628
+    },
+    {
+      "id": "warp",
+      "file": "warp.webp",
+      "prompt": "Create ONE square skill illustration for a PIXEL ART collectible game card and its matching ability icon. TRUE pixel art designed on a strict 64x64 grid, nearest-neighbor enlargement: hard square pixel clusters, stepped outlines, limited 16-color palette, deliberate 1-pixel highlights. Premium detailed 16-bit / 32-bit action RPG inventory sprite artwork. Large central subject fills 80 percent, bold recognizable silhouette and rich solid-color material shading, dark midnight teal pixel vignette background. Subject: a futuristic armored figure dissolving into cyan square pixels inside a vertical white-blue warp portal, clear portal opening and cyan data trail. Keep large simple readable masses suitable at 56px. No smooth painting, no brushwork, no vector, no line-only pictogram, no 3D, no blur, no antialiasing, no gradients, no text, no numbers, no border, no card frame. Full-bleed square pixel illustration only.",
+      "width": 512,
+      "height": 512,
+      "bytes": 227430
+    }
+  ]
+}
