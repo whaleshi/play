@@ -2,7 +2,7 @@
 import { it, expect, vi } from "vitest";
 import { createServer } from "node:http";
 import { WebSocket } from "ws";
-import type { AddressInfo } from "node:net";
+import type { AddressInfo, Socket } from "node:net";
 import type { Account } from "../lib/duel/account";
 import type { ServerMessage } from "../lib/duel/protocol";
 vi.mock("../lib/server/accounts", () => ({
@@ -37,6 +37,8 @@ it("accepts only input intentions, never client positions or damage", () => {
 });
 it("authenticates rooms, enforces inventory and restores a seat", async () => {
 	const server = createServer();
+	const transports: Socket[] = [];
+	server.on("connection", (socket) => transports.push(socket));
 	const arena = attachDuelServer(server, async (cookie) =>
 		cookie
 			? {
@@ -148,6 +150,21 @@ it("authenticates rooms, enforces inventory and restores a seat", async () => {
 					: []
 			);
 		expect(casts).toHaveLength(1);
+		const firstPacket = queues.get(a)!.length;
+		const wireStart = transports[0].bytesWritten;
+		await vi.waitFor(() =>
+			expect(queues.get(a)!.length - firstPacket).toBeGreaterThanOrEqual(
+				8
+			)
+		);
+		const rawBytes = queues
+			.get(a)!
+			.slice(firstPacket)
+			.reduce((sum, m) => sum + Buffer.byteLength(JSON.stringify(m)), 0);
+		expect(
+			(transports[0].bytesWritten - wireStart) / rawBytes
+		).toBeLessThan(0.35);
+
 		a.close();
 		await vi.waitFor(() =>
 			expect(arena.rooms.get(welcome.code)?.room.state.phase).toBe(

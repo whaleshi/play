@@ -141,10 +141,12 @@ export function attachDuelServer(
 		maxPayload: 4096,
 		perMessageDeflate: {
 			threshold: 256,
-			serverNoContextTakeover: true,
+			// Reuse the small dictionary across similar state frames.
+			serverNoContextTakeover: false,
+			serverMaxWindowBits: 12,
 			clientNoContextTakeover: true,
 			concurrencyLimit: 4,
-			zlibDeflateOptions: { level: 3 },
+			zlibDeflateOptions: { level: 3, memLevel: 4 },
 		},
 	});
 	const rooms = new Map<string, { room: DuelRoom; activeAt: number }>(),
