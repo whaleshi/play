@@ -64,12 +64,12 @@ export function ArenaCanvas({
 			number,
 			ReturnType<typeof createCombatProjectile>
 		>();
-		const followers: { owner: string; effect: ArrowImpact }[] = [];
-		const muzzles: {
+		let followers: { owner: string; effect: ArrowImpact }[] = [];
+		let muzzles: {
 			owner: string;
 			effect: ReturnType<typeof createGatlingMuzzle>;
 		}[] = [];
-		const mortars: MortarDeployment[] = [];
+		let mortars: MortarDeployment[] = [];
 		const positions = new Map<string, { x: number; y: number }>();
 		const statuses = new Map<string, ReturnType<typeof createBodyStatus>>();
 		const statusRemaining = new Map<string, number>();
@@ -306,6 +306,9 @@ export function ArenaCanvas({
 						projectile.finish();
 					if (projectile.effect.done()) projectiles.delete(id);
 				}
+				followers = followers.filter((f) => !f.effect.done());
+				muzzles = muzzles.filter((m) => !m.effect.done());
+				mortars = mortars.filter((m) => m.age < 1.6);
 				for (const follower of followers) {
 					const owner = room.players.find(
 						(p) => p.id === follower.owner

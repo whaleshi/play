@@ -139,20 +139,43 @@ export function attachDuelServer(
 	const wss = new WebSocketServer({
 		noServer: true,
 		maxPayload: 4096,
-		perMessageDeflate: false,
+		perMessageDeflate: {
+			threshold: 256,
+			serverNoContextTakeover: true,
+			clientNoContextTakeover: true,
+			concurrencyLimit: 4,
+			zlibDeflateOptions: { level: 3 },
+		},
 	});
 	const rooms = new Map<string, { room: DuelRoom; activeAt: number }>(),
 		members = new Map<WebSocket, Member>(),
 		alive = new Set<WebSocket>();
+	const eventCursors = new WeakMap<WebSocket, number>();
 	const send = (ws: WebSocket, message: ServerMessage) => {
-		if (ws.readyState === WebSocket.OPEN && ws.bufferedAmount < 262144)
-			ws.send(JSON.stringify(message));
+		if (ws.readyState !== WebSocket.OPEN || ws.bufferedAmount >= 16384)
+			return false;
+		// Keep the newest state for the next tick instead of queuing stale frames.
+		if (message.type === "snapshot" && ws.bufferedAmount > 0) return false;
+		ws.send(JSON.stringify(message));
+		return true;
 	};
 	const broadcast = (room: DuelRoom) => {
 		persist(room);
-		for (const m of members.values())
-			if (m.room === room)
-				send(m.socket, { type: "snapshot", room: room.state });
+		for (const m of members.values()) {
+			if (m.room !== room) continue;
+			const cursor = eventCursors.get(m.socket) ?? 0;
+			const events = room.state.events.filter((e) => e.id > cursor);
+			if (
+				send(m.socket, {
+					type: "snapshot",
+					room: { ...room.state, events },
+				})
+			)
+				eventCursors.set(
+					m.socket,
+					room.state.events.at(-1)?.id ?? cursor
+				);
+		}
 	};
 	const detach = (ws: WebSocket, leave = false) => {
 		const m = members.get(ws);
@@ -172,6 +195,7 @@ export function attachDuelServer(
 				members.delete(old.socket);
 				old.socket.close(4001, "新连接已恢复会话");
 			}
+		eventCursors.delete(ws);
 		seat.userId = accounts.get(ws)!.id;
 		members.set(ws, { room, seat, socket: ws });
 		room.resume(seat);
@@ -300,7 +324,8 @@ export function attachDuelServer(
 						throw Error("尚未解锁这个技能");
 					room.cast(seat, message.skill);
 				}
-				broadcast(room);
+				if (message.type !== "input" && message.type !== "scene-ready")
+					broadcast(room);
 			} catch (error) {
 				send(ws, {
 					type: "error",

@@ -13,6 +13,7 @@ import {
 import { HEROES } from "../character-studio/catalog";
 import { HERO_SKILLS } from "../character-studio/skill-catalog";
 import { SkillIcon } from "../character-studio/skill-icons";
+import { mergeSnapshot } from "../../lib/duel/snapshot";
 import { BattleScene } from "./battle-scene";
 import { WEATHER } from "../game/scene-selection";
 const button =
@@ -63,7 +64,8 @@ export function PlayPage() {
 		if (!account) return;
 		let stopped = false,
 			timer: ReturnType<typeof setTimeout>,
-			attempt = 0;
+			attempt = 0,
+			lastHudAt = 0;
 		try {
 			resume.current = JSON.parse(
 				sessionStorage.getItem("pixel-room") ?? "null"
@@ -109,8 +111,24 @@ export function PlayPage() {
 					setBusy(false);
 				}
 				if (m.type === "snapshot") {
-					snapshot.current = m.room;
-					setRoom(m.room);
+					const previous = snapshot.current;
+					const next = mergeSnapshot(previous, m.room);
+					snapshot.current = next;
+					const now = performance.now();
+					if (
+						now - lastHudAt >= 100 ||
+						!previous ||
+						previous.code !== next.code ||
+						previous.round !== next.round ||
+						previous.phase !== next.phase ||
+						previous.players.length !== next.players.length ||
+						previous.players.some(
+							(p, i) => p.role !== next.players[i]?.role
+						)
+					) {
+						lastHudAt = now;
+						setRoom(next);
+					}
 					setBusy(false);
 				}
 				if (m.type === "pong")

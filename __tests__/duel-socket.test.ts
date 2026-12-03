@@ -109,6 +109,7 @@ it("authenticates rooms, enforces inventory and restores a seat", async () => {
 		expect(arena.rooms.get(welcome.code)!.room.seats[0].fighter.name).toBe(
 			"alice"
 		);
+		expect(a.extensions).toContain("permessage-deflate");
 		const liveRoom = arena.rooms.get(welcome.code)!.room;
 		liveRoom.state.phase = "playing";
 		send(a, { type: "role", role: "mage" });
@@ -120,6 +121,33 @@ it("authenticates rooms, enforces inventory and restores a seat", async () => {
 			((await next(b, "error")) as { message: string }).message
 		).toContain("未解锁");
 		expect(liveRoom.seats[1].fighter.role).toBe("archer");
+		// A cast is delivered once per recipient, rather than replayed in every state frame.
+		send(b, { type: "cast", skill: "shot" });
+		await vi.waitFor(() =>
+			expect(
+				queues
+					.get(a)!
+					.some(
+						(m) =>
+							m.type === "snapshot" &&
+							m.room.events.some((e) => e.type === "cast")
+					)
+			).toBe(true)
+		);
+		await vi.waitFor(() => {
+			const snapshots = queues
+				.get(a)!
+				.filter((m) => m.type === "snapshot");
+			expect(snapshots.at(-1)?.room.events).toEqual([]);
+		});
+		const casts = queues
+			.get(a)!
+			.flatMap((m) =>
+				m.type === "snapshot"
+					? m.room.events.filter((e) => e.type === "cast")
+					: []
+			);
+		expect(casts).toHaveLength(1);
 		a.close();
 		await vi.waitFor(() =>
 			expect(arena.rooms.get(welcome.code)?.room.state.phase).toBe(
